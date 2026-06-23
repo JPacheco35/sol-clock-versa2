@@ -1,0 +1,70 @@
+<svg class="background">
+
+  <!-- Background -->
+  <rect x="0" y="0" width="300" height="300" fill="#0a0e27" />
+
+  <!-- Top accent -->
+  <rect x="45" y="10" width="210" height="2" fill="#ff7b25" opacity="0.6" />
+
+  <!-- Mars -->
+  <circle cx="150" cy="32" r="12" fill="#d66a2c" />
+
+  <!-- Stars -->
+  <circle cx="35" cy="40" r="1" fill="#ffffff" opacity="0.9" />
+  <circle cx="260" cy="55" r="1" fill="#ffffff" opacity="0.9" />
+  <circle cx="45" cy="105" r="1" fill="#ffffff" opacity="0.9" />
+  <circle cx="250" cy="90" r="1" fill="#ffffff" opacity="0.9" />
+  <circle cx="270" cy="150" r="1" fill="#ffffff" opacity="0.9" />
+  <circle cx="30" cy="200" r="1" fill="#ffffff" opacity="0.9" />
+  <circle cx="280" cy="220" r="1" fill="#ffffff" opacity="0.9" />
+
+  <!-- Title -->
+  <text
+    x="150"
+    y="70"
+    text-anchor="middle"
+    fill="#ff9d3d"
+    font-size="26"
+    font-family="System-Bold">
+    MARTIAN TIME
+  </text>
+
+  <!-- Time -->
+  <text
+    id="myLabel"
+    x="150"
+    y="145"
+    text-anchor="middle"
+    fill="#ffffff"
+    font-size="72"
+    font-family="System-Bold">
+    88:88:88
+  </text>
+
+  <!-- Sol -->
+  <text
+    id="solLabel"
+    x="150"
+    y="185"
+    text-anchor="middle"
+    fill="#ffb84d"
+    font-size="22"
+    font-family="System-Bold">
+    SOL 99999
+  </text>
+
+  <!-- Divider -->
+  <rect x="45" y="200" width="210" height="2" fill="#ff7b25" opacity="0.8" />
+
+  <!-- Footer -->
+  <text
+    x="150"
+    y="240"
+    text-anchor="middle"
+    fill="#ff9d3d"
+    font-size="18"
+    font-family="System-Bold">
+    MTC+0
+  </text>
+
+</svg>

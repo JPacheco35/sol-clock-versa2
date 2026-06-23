@@ -1,0 +1,61 @@
+.background {
+  fill: #0a0e27;
+}
+
+#mars {
+  fill: #d66a2c;
+}
+
+#marsGlow {
+  fill: none;
+  opacity: 0.4;
+}
+
+#title {
+  fill: #ff9d3d;
+  font-size: 26;
+  font-family: System-Bold;
+}
+
+#myLabel {
+  fill: #ffffff;
+  font-size: 72;
+  font-family: System-Bold;
+}
+
+#solLabel {
+  fill: #ffb84d;
+  font-size: 22;
+  font-family: System-Bold;
+}
+
+#timeBg {
+  fill: #1a1f35;
+  opacity: 0.6;
+}
+
+#line {
+  fill: #ff7b25;
+  opacity: 0.8;
+}
+
+#footer {
+  fill: #ff9d3d;
+  font-size: 18;
+  font-family: System-Bold;
+}
+
+circle {
+  fill: white;
+  opacity: 0.9;
+}
+
+#topAccent {
+  fill: #ff7b25;
+  opacity: 0.6;
+}
+
+#bottomAccent {
+  fill: #ff7b25;
+  opacity: 0.6;
+}
